@@ -1,0 +1,4 @@
+pdfplumber
+anthropic
+pydantic
+openpyxl

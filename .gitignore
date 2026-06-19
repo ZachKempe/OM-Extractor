@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Generated Excel output
+*.xlsx
+
+# Offering memorandum PDFs
+*.pdf
+
+# Environment / secrets
+*.env
+.env
