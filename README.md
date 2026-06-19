@@ -40,7 +40,7 @@ Three real broker OMs across three formats:
 ## Setup
 
 ```bash
-git clone https://github.com/yourusername/om-extractor
+git clone https://github.com/ZachKempe/OM-Extractor
 cd om-extractor
 python -m venv venv
 source venv/bin/activate
